@@ -19,12 +19,12 @@ export const services = [
   {
     slug: 'lounge', title: 'Lounge', to: '/services/lounge',
     description: 'Lounge access is included with your stay.',
-    practicalDetails: ['No additional access charge.'],
+    practicalDetails: ['No additional access charge for staying guests.', 'Ask staff about access arrangements before your visit.'],
   },
   {
     slug: 'massage-chair', title: 'Massage Chair', to: '/services/massage-chair',
     description: 'Massage chair sessions last 15–30 minutes.',
-    practicalDetails: ['Discount available for staying guests.', 'Prices to be confirmed.'],
+    practicalDetails: ['Discount available for staying guests.', 'Ask staff for current prices, availability and instructions before using the chair.'],
   },
 ] as const satisfies readonly Service[]
 
@@ -34,6 +34,6 @@ export const serviceCatalogue = [
   {
     slug: 'bar', title: 'Our bar', to: '/our-bar',
     description: 'An in-house bar at Dorchester Inn.',
-    practicalDetails: ['Half price on cocktails during happy hour.'],
+    practicalDetails: ['Check current cocktail happy-hour details before visiting.'],
   },
 ] as const satisfies readonly Service[]

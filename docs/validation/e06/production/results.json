@@ -1,0 +1,388 @@
+{
+  "views": [
+    {
+      "ticket": "e06-t01",
+      "width": 390,
+      "title": "Rooms",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t02",
+      "width": 390,
+      "title": "Services",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t03",
+      "width": 390,
+      "title": "About us",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t06",
+      "width": 390,
+      "title": "Basic Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t07",
+      "width": 390,
+      "title": "Standard Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t08",
+      "width": 390,
+      "title": "Deluxe Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t09",
+      "width": 390,
+      "title": "FAQs",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t10",
+      "width": 390,
+      "title": "Lounge",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t11",
+      "width": 390,
+      "title": "Massage Chair",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t01",
+      "width": 768,
+      "title": "Rooms",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t02",
+      "width": 768,
+      "title": "Services",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t03",
+      "width": 768,
+      "title": "About us",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t06",
+      "width": 768,
+      "title": "Basic Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t07",
+      "width": 768,
+      "title": "Standard Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t08",
+      "width": 768,
+      "title": "Deluxe Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t09",
+      "width": 768,
+      "title": "FAQs",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t10",
+      "width": 768,
+      "title": "Lounge",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t11",
+      "width": 768,
+      "title": "Massage Chair",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t01",
+      "width": 1440,
+      "title": "Rooms",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t02",
+      "width": 1440,
+      "title": "Services",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t03",
+      "width": 1440,
+      "title": "About us",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t06",
+      "width": 1440,
+      "title": "Basic Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t07",
+      "width": 1440,
+      "title": "Standard Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t08",
+      "width": 1440,
+      "title": "Deluxe Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t09",
+      "width": 1440,
+      "title": "FAQs",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t10",
+      "width": 1440,
+      "title": "Lounge",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t11",
+      "width": 1440,
+      "title": "Massage Chair",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t01",
+      "width": 1600,
+      "title": "Rooms",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t02",
+      "width": 1600,
+      "title": "Services",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t03",
+      "width": 1600,
+      "title": "About us",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t06",
+      "width": 1600,
+      "title": "Basic Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t07",
+      "width": 1600,
+      "title": "Standard Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t08",
+      "width": 1600,
+      "title": "Deluxe Double Room",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t09",
+      "width": 1600,
+      "title": "FAQs",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t10",
+      "width": 1600,
+      "title": "Lounge",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    },
+    {
+      "ticket": "e06-t11",
+      "width": 1600,
+      "title": "Massage Chair",
+      "overflow": false,
+      "images": true,
+      "focus": true
+    }
+  ],
+  "journeys": [
+    {
+      "width": 390,
+      "slug": "basic-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 390,
+      "slug": "standard-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 390,
+      "slug": "deluxe-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 768,
+      "slug": "basic-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 768,
+      "slug": "standard-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 768,
+      "slug": "deluxe-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 1440,
+      "slug": "basic-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 1440,
+      "slug": "standard-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 1440,
+      "slug": "deluxe-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 1600,
+      "slug": "basic-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 1600,
+      "slug": "standard-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "width": 1600,
+      "slug": "deluxe-double",
+      "preference": true,
+      "email": true,
+      "lightbox": true
+    },
+    {
+      "route": "/rooms/not-a-room",
+      "notFound": true
+    },
+    {
+      "route": "/services/not-a-service",
+      "notFound": true
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

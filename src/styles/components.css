@@ -41,8 +41,9 @@
 
   .button-primary:focus-visible {
     @apply bg-gold-hover;
-    outline: none;
-    box-shadow: none;
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--color-surface);
   }
 
   @media (forced-colors: active) {

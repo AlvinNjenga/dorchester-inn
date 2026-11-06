@@ -1,0 +1,40 @@
+{
+  "views": [
+    {
+      "width": 390,
+      "columns": 1,
+      "uniqueDecodedPhotos": 10,
+      "keyboardOpenCloseFocusReturns": 10,
+      "navigationAndRefresh": "pass",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "columns": 2,
+      "uniqueDecodedPhotos": 10,
+      "keyboardOpenCloseFocusReturns": 10,
+      "navigationAndRefresh": "pass",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "columns": 3,
+      "uniqueDecodedPhotos": 10,
+      "keyboardOpenCloseFocusReturns": 10,
+      "navigationAndRefresh": "pass",
+      "overflow": false
+    },
+    {
+      "width": 1600,
+      "columns": 3,
+      "uniqueDecodedPhotos": 10,
+      "keyboardOpenCloseFocusReturns": 10,
+      "navigationAndRefresh": "pass",
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "enlargedTextAndReducedMotion": "pass at 320/390px",
+  "imageFailureFallbackAndContact": "pass"
+}

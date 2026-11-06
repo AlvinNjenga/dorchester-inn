@@ -1,5 +1,6 @@
 import { data, useParams } from 'react-router'
-import PagePlaceholder from '@/components/PagePlaceholder'
+import ServiceDetailLayout from '@/components/ServiceDetailLayout'
+import { businessInfo } from '@/content/business'
 import { services } from '@/content/services'
 
 export default function ServiceDetailsPage() {
@@ -10,5 +11,5 @@ export default function ServiceDetailsPage() {
     throw data('Service not found', { status: 404 })
   }
 
-  return <PagePlaceholder title={service.title} />
+  return <ServiceDetailLayout service={service} contactAction={{ label: 'Call the guesthouse', href: businessInfo.phone.href }} />
 }

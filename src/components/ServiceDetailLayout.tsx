@@ -3,6 +3,7 @@ import ActionLink from '@/components/ActionLink'
 import PageTitleBand from '@/components/PageTitleBand'
 import SectionHeading from '@/components/SectionHeading'
 import type { ServiceDetail } from '@/content/services'
+import { cn } from '@/lib/utils'
 
 type ServiceDetailLayoutProps = {
   service: ServiceDetail
@@ -16,13 +17,9 @@ export default function ServiceDetailLayout({ service, contactAction }: ServiceD
     <>
       <PageTitleBand title={service.title} breadcrumbs={[{ label: 'Home', to: '/' }, { label: 'Services', to: '/services' }]} />
       <div className="site-container space-y-12 py-12 lg:space-y-16 lg:py-20">
-        <div className="grid min-w-0 items-start gap-8 lg:grid-cols-2 lg:gap-12">
-          {service.image ? (
+        <div className={cn('grid min-w-0 items-start gap-8 lg:gap-12', service.image && 'lg:grid-cols-2')}>
+          {service.image && (
             <img src={service.image.src} alt={service.image.alt} width={service.image.width} height={service.image.height} loading="lazy" decoding="async" className="aspect-4/3 w-full rounded-lg object-cover" />
-          ) : (
-            <div className="flex aspect-4/3 items-center justify-center rounded-lg border border-border bg-surface p-8 text-center text-text-muted">
-              <p>Development placeholder: {service.title} photograph pending</p>
-            </div>
           )}
           <section aria-labelledby={`${id}-about`} className="min-w-0 space-y-6 wrap-anywhere">
             <SectionHeading id={`${id}-about`} title={`About ${service.title}`} align="left" />

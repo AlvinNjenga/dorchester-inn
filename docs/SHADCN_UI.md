@@ -28,4 +28,6 @@ Persistent agent guidance lives in the root `AGENTS.md`; shared-component notes 
 
 ## Setup verification
 
+E05-T02 update, 3 November 2026: added Dialog, Carousel and their Button dependency using the installed CLI. Added `radix-ui` and `embla-carousel-react`; generated files are in `src/components/ui`. Reviewed imports to use `@/lib/utils`, retained site focus styling, added reduced-motion behaviour and replaced the generated carousel's effect-driven state with an external-store subscription to satisfy the project's React rules. Global palette, typography and navigation were not changed. Gallery validation is recorded in [validation/e05-t02/README.md](validation/e05-t02/README.md). The following paragraph records the original installation baseline.
+
 Installed CLI version: 4.23.0. `npm run ui -- info` correctly reports Vite, Tailwind v4, TypeScript, Radix/new-york, the existing `@` alias and configured source paths. No UI primitives have been generated yet. Build, lint and `cn` class-merging checks passed. Desktop disclosure checks passed at four widths, and the full mobile navigation checks (17 destinations, dismissal, focus, scrolling, resizing and text resizing) passed after the CSS imports were added. Existing validation scripts are in `docs/validation/e03-t02` and `docs/validation/e03-t03`.

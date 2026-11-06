@@ -1,0 +1,84 @@
+{
+  "views": [
+    {
+      "ticket": "E07-T01",
+      "width": 390,
+      "overflow": false,
+      "keyboardFocus": true
+    },
+    {
+      "ticket": "E07-T04",
+      "width": 390,
+      "overflow": false,
+      "keyboardFocus": true
+    },
+    {
+      "ticket": "E07-T01",
+      "width": 768,
+      "overflow": false,
+      "keyboardFocus": true
+    },
+    {
+      "ticket": "E07-T04",
+      "width": 768,
+      "overflow": false,
+      "keyboardFocus": true
+    },
+    {
+      "ticket": "E07-T01",
+      "width": 1440,
+      "overflow": false,
+      "keyboardFocus": true
+    },
+    {
+      "ticket": "E07-T04",
+      "width": 1440,
+      "overflow": false,
+      "keyboardFocus": true
+    },
+    {
+      "ticket": "E07-T01",
+      "width": 1600,
+      "overflow": false,
+      "keyboardFocus": true
+    },
+    {
+      "ticket": "E07-T04",
+      "width": 1600,
+      "overflow": false,
+      "keyboardFocus": true
+    }
+  ],
+  "journeys": [
+    {
+      "width": 390,
+      "barToOffer": true,
+      "offerToBar": true,
+      "lounge": true,
+      "servicesToBar": true
+    },
+    {
+      "width": 768,
+      "barToOffer": true,
+      "offerToBar": true,
+      "lounge": true,
+      "servicesToBar": true
+    },
+    {
+      "width": 1440,
+      "barToOffer": true,
+      "offerToBar": true,
+      "lounge": true,
+      "servicesToBar": true
+    },
+    {
+      "width": 1600,
+      "barToOffer": true,
+      "offerToBar": true,
+      "lounge": true,
+      "servicesToBar": true
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

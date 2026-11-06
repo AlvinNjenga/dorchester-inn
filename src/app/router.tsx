@@ -17,6 +17,16 @@ export const router = createBrowserRouter([
         ErrorBoundary: RouteError,
         children: [
           ...(import.meta.env.DEV ? [{
+            path: '__home-sample/:newsState',
+            handle: { fullWidth: true },
+            loader: ({ params }: { params: { newsState?: string } }) => {
+              if (!['loading', 'empty', 'error'].includes(params.newsState ?? '')) {
+                throw new Response('Development sample not found', { status: 404 })
+              }
+              return null
+            },
+            lazy: async () => ({ Component: (await import('@/pages/HomeResilienceSamplePage')).default }),
+          }, {
             path: '__style-sample',
             handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/StyleSamplePage')).default }),
@@ -33,30 +43,37 @@ export const router = createBrowserRouter([
           }] : []),
           {
             index: true,
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/HomePage')).default }),
           },
           {
             path: 'services',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/ServicesPage')).default }),
           },
           {
             path: 'make-a-booking',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/BookingPage')).default }),
           },
           {
             path: 'rooms',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/RoomsPage')).default }),
           },
           {
             path: 'our-bar',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/BarPage')).default }),
           },
           {
             path: 'cocktail-happy-hour',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/HappyHourPage')).default }),
           },
           {
             path: 'about-us',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/AboutPage')).default }),
           },
           {
@@ -77,14 +94,17 @@ export const router = createBrowserRouter([
           },
           {
             path: 'gallery',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/GalleryPage')).default }),
           },
           {
             path: 'faqs',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/FaqsPage')).default }),
           },
           {
             path: 'rooms/:roomSlug',
+            handle: { fullWidth: true },
             loader: ({ params }) => {
               if (!rooms.some((room) => room.slug === params.roomSlug)) {
                 throw new Response('Room not found', { status: 404 })
@@ -95,6 +115,7 @@ export const router = createBrowserRouter([
           },
           {
             path: 'services/:serviceSlug',
+            handle: { fullWidth: true },
             loader: ({ params }) => {
               if (!services.some((service) => service.slug === params.serviceSlug)) {
                 throw new Response('Service not found', { status: 404 })

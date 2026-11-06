@@ -1,0 +1,173 @@
+{
+  "views": [
+    {
+      "route": "/make-a-booking",
+      "width": 390,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/leave-a-review",
+      "width": 390,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/make-a-booking",
+      "width": 768,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/contact",
+      "width": 768,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/leave-a-review",
+      "width": 768,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/make-a-booking",
+      "width": 1440,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/leave-a-review",
+      "width": 1440,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/make-a-booking",
+      "width": 1600,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/contact",
+      "width": 1600,
+      "overflow": false,
+      "focus": true
+    },
+    {
+      "route": "/leave-a-review",
+      "width": 1600,
+      "overflow": false,
+      "focus": true
+    }
+  ],
+  "journeys": [
+    {
+      "width": 390,
+      "homepage": true,
+      "rooms": 3,
+      "services": 2,
+      "happyHour": true,
+      "footer": true,
+      "externalIntercepted": true,
+      "map": "pending owner verification; phone fallback checked"
+    },
+    {
+      "width": 768,
+      "homepage": true,
+      "rooms": 3,
+      "services": 2,
+      "happyHour": true,
+      "footer": true,
+      "externalIntercepted": true,
+      "map": "pending owner verification; phone fallback checked"
+    },
+    {
+      "width": 1440,
+      "homepage": true,
+      "rooms": 3,
+      "services": 2,
+      "happyHour": true,
+      "footer": true,
+      "externalIntercepted": true,
+      "map": "pending owner verification; phone fallback checked"
+    },
+    {
+      "width": 1600,
+      "homepage": true,
+      "rooms": 3,
+      "services": 2,
+      "happyHour": true,
+      "footer": true,
+      "externalIntercepted": true,
+      "map": "pending owner verification; phone fallback checked"
+    }
+  ],
+  "validation": [
+    {
+      "query": "room=unknown&arrival=2030-02-30&departure=2030-03-02",
+      "invalid": true,
+      "passed": true
+    },
+    {
+      "query": "room=%0D%0ABcc%3Aevil&arrival=2030-12-12&departure=2030-12-10",
+      "invalid": true,
+      "passed": true
+    },
+    {
+      "query": "arrival=2020-01-01&departure=2020-01-02",
+      "invalid": true,
+      "passed": true
+    },
+    {
+      "query": "arrival=2030-12-10",
+      "invalid": true,
+      "passed": true
+    },
+    {
+      "query": "arrival=2030-12-10&departure=2030-12-10",
+      "invalid": true,
+      "passed": true
+    },
+    {
+      "query": "arrival=2032-02-29&departure=2032-03-01",
+      "invalid": false,
+      "passed": true
+    }
+  ],
+  "external": [
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/contact-us/",
+    "https://dorchesterinnke.com/reviews/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/contact-us/",
+    "https://dorchesterinnke.com/reviews/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/contact-us/",
+    "https://dorchesterinnke.com/reviews/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/booking-enquiry/",
+    "https://dorchesterinnke.com/contact-us/",
+    "https://dorchesterinnke.com/reviews/"
+  ],
+  "errors": []
+}

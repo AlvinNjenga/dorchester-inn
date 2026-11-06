@@ -1,0 +1,40 @@
+{
+  "views": [
+    {
+      "width": 390,
+      "columns": 1,
+      "allImagesDecoded": true,
+      "overflow": false,
+      "keyboardJourneys": 11,
+      "pointerJourneys": 4
+    },
+    {
+      "width": 768,
+      "columns": 2,
+      "allImagesDecoded": true,
+      "overflow": false,
+      "keyboardJourneys": 11,
+      "pointerJourneys": 4
+    },
+    {
+      "width": 1440,
+      "columns": 3,
+      "allImagesDecoded": true,
+      "overflow": false,
+      "keyboardJourneys": 11,
+      "pointerJourneys": 4
+    },
+    {
+      "width": 1600,
+      "columns": 3,
+      "allImagesDecoded": true,
+      "overflow": false,
+      "keyboardJourneys": 11,
+      "pointerJourneys": 4
+    }
+  ],
+  "errors": [],
+  "doubledTextNoOverflow": true,
+  "imageFailure": "section text and actions remain usable without overflow",
+  "reducedMotion": "pass"
+}

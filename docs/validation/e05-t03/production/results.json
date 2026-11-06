@@ -1,0 +1,562 @@
+{
+  "views": [
+    {
+      "width": 390,
+      "height": 8379,
+      "overflow": false,
+      "sections": [
+        {
+          "title": "Private rooms. A Nairobi welcome.",
+          "x": 0,
+          "y": 80,
+          "width": 390,
+          "height": 902.125
+        },
+        {
+          "title": "Make yourself at home in Nairobi",
+          "x": 20,
+          "y": 982.125,
+          "width": 350,
+          "height": 1326.53125
+        },
+        {
+          "title": "Take a look inside",
+          "x": 0,
+          "y": 2308.65625,
+          "width": 390,
+          "height": 714.6875
+        },
+        {
+          "title": "Find your place to stay",
+          "x": 20,
+          "y": 3023.34375,
+          "width": 350,
+          "height": 1871.046875
+        },
+        {
+          "title": "Around the guesthouse",
+          "x": 0,
+          "y": 4894.390625,
+          "width": 390,
+          "height": 1529.921875
+        },
+        {
+          "title": "From the blog",
+          "x": 20,
+          "y": 6424.3125,
+          "width": 350,
+          "height": 279.1875
+        }
+      ],
+      "imageCrops": [
+        {
+          "alt": "",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 0,
+          "y": 80,
+          "width": 390,
+          "height": 635.75
+        },
+        {
+          "alt": "A Dorchester room with a double bed, mosquito net and tea tray",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 28,
+          "y": 1038.125,
+          "width": 334,
+          "height": 250.5
+        },
+        {
+          "alt": "A Dorchester double bed with white bedding, red accents and folded towels",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 28,
+          "y": 1658.1875,
+          "width": 334,
+          "height": 250.5
+        },
+        {
+          "alt": "A double bed beneath a mosquito net with a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 28,
+          "y": 2507.84375,
+          "width": 334,
+          "height": 250.5
+        },
+        {
+          "alt": "Folded towels on white bedding with red checked accents",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 394,
+          "y": 2507.84375,
+          "width": 334,
+          "height": 250.5
+        },
+        {
+          "alt": "A double bed with white bedding and red accents beneath a mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 760,
+          "y": 2507.84375,
+          "width": 334,
+          "height": 250.5
+        },
+        {
+          "alt": "Double bed with a mosquito net and a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 28,
+          "y": 3240.125,
+          "width": 334,
+          "height": 222.65625
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 28,
+          "y": 3759.546875,
+          "width": 334,
+          "height": 222.65625
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 28,
+          "y": 4278.96875,
+          "width": 334,
+          "height": 222.65625
+        }
+      ],
+      "keyboardJourneys": 11,
+      "pointerJourneys": 6
+    },
+    {
+      "width": 768,
+      "height": 6234,
+      "overflow": false,
+      "sections": [
+        {
+          "title": "Private rooms. A Nairobi welcome.",
+          "x": 0,
+          "y": 80,
+          "width": 768,
+          "height": 823.1875
+        },
+        {
+          "title": "Make yourself at home in Nairobi",
+          "x": 32,
+          "y": 903.1875,
+          "width": 704,
+          "height": 819.125
+        },
+        {
+          "title": "Take a look inside",
+          "x": 0,
+          "y": 1722.3125,
+          "width": 768,
+          "height": 689.390625
+        },
+        {
+          "title": "Find your place to stay",
+          "x": 32,
+          "y": 2411.703125,
+          "width": 704,
+          "height": 1338.328125
+        },
+        {
+          "title": "Around the guesthouse",
+          "x": 0,
+          "y": 3750.03125,
+          "width": 768,
+          "height": 1146.359375
+        },
+        {
+          "title": "From the blog",
+          "x": 32,
+          "y": 4896.390625,
+          "width": 704,
+          "height": 258.390625
+        }
+      ],
+      "imageCrops": [
+        {
+          "alt": "",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 0,
+          "y": 80,
+          "width": 768,
+          "height": 608
+        },
+        {
+          "alt": "A Dorchester room with a double bed, mosquito net and tea tray",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 40,
+          "y": 959.1875,
+          "width": 344,
+          "height": 353.5625
+        },
+        {
+          "alt": "A Dorchester double bed with white bedding, red accents and folded towels",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 384,
+          "y": 1312.75,
+          "width": 344,
+          "height": 353.5625
+        },
+        {
+          "alt": "A double bed beneath a mosquito net with a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 40,
+          "y": 1900.703125,
+          "width": 328,
+          "height": 246
+        },
+        {
+          "alt": "Folded towels on white bedding with red checked accents",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 400,
+          "y": 1900.703125,
+          "width": 328,
+          "height": 246
+        },
+        {
+          "alt": "A double bed with white bedding and red accents beneath a mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 760,
+          "y": 1900.703125,
+          "width": 328,
+          "height": 246
+        },
+        {
+          "alt": "Double bed with a mosquito net and a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 40,
+          "y": 2607.6875,
+          "width": 324,
+          "height": 216
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 404,
+          "y": 2607.6875,
+          "width": 324,
+          "height": 216
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 40,
+          "y": 3130.859375,
+          "width": 324,
+          "height": 216
+        }
+      ],
+      "keyboardJourneys": 11,
+      "pointerJourneys": 6
+    },
+    {
+      "width": 1440,
+      "height": 5747,
+      "overflow": false,
+      "sections": [
+        {
+          "title": "Private rooms. A Nairobi welcome.",
+          "x": 0,
+          "y": 80,
+          "width": 1440,
+          "height": 1011.6875
+        },
+        {
+          "title": "Make yourself at home in Nairobi",
+          "x": 110,
+          "y": 1091.6875,
+          "width": 1220,
+          "height": 999.875
+        },
+        {
+          "title": "Take a look inside",
+          "x": 0,
+          "y": 2091.5625,
+          "width": 1440,
+          "height": 806.265625
+        },
+        {
+          "title": "Find your place to stay",
+          "x": 110,
+          "y": 2897.828125,
+          "width": 1220,
+          "height": 965.6875
+        },
+        {
+          "title": "Around the guesthouse",
+          "x": 0,
+          "y": 3863.515625,
+          "width": 1440,
+          "height": 844.53125
+        },
+        {
+          "title": "From the blog",
+          "x": 110,
+          "y": 4708.046875,
+          "width": 1220,
+          "height": 336.28125
+        }
+      ],
+      "imageCrops": [
+        {
+          "alt": "",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 0,
+          "y": 80,
+          "width": 1440,
+          "height": 920
+        },
+        {
+          "alt": "A Dorchester room with a double bed, mosquito net and tea tray",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 118,
+          "y": 1179.6875,
+          "width": 602,
+          "height": 411.9375
+        },
+        {
+          "alt": "A Dorchester double bed with white bedding, red accents and folded towels",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 720,
+          "y": 1591.625,
+          "width": 602,
+          "height": 411.9375
+        },
+        {
+          "alt": "A double bed beneath a mosquito net with a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 118,
+          "y": 2315.84375,
+          "width": 379.984375,
+          "height": 284.984375
+        },
+        {
+          "alt": "Folded towels on white bedding with red checked accents",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 529.984375,
+          "y": 2315.84375,
+          "width": 379.984375,
+          "height": 284.984375
+        },
+        {
+          "alt": "A double bed with white bedding and red accents beneath a mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 941.96875,
+          "y": 2315.84375,
+          "width": 379.984375,
+          "height": 284.984375
+        },
+        {
+          "alt": "Double bed with a mosquito net and a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 118,
+          "y": 3143.796875,
+          "width": 374.65625,
+          "height": 249.765625
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 532.65625,
+          "y": 3143.796875,
+          "width": 374.671875,
+          "height": 249.78125
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 947.328125,
+          "y": 3143.796875,
+          "width": 374.65625,
+          "height": 249.765625
+        }
+      ],
+      "keyboardJourneys": 11,
+      "pointerJourneys": 6
+    },
+    {
+      "width": 1600,
+      "height": 5747,
+      "overflow": false,
+      "sections": [
+        {
+          "title": "Private rooms. A Nairobi welcome.",
+          "x": 0,
+          "y": 80,
+          "width": 1600,
+          "height": 1011.6875
+        },
+        {
+          "title": "Make yourself at home in Nairobi",
+          "x": 190,
+          "y": 1091.6875,
+          "width": 1220,
+          "height": 999.875
+        },
+        {
+          "title": "Take a look inside",
+          "x": 0,
+          "y": 2091.5625,
+          "width": 1600,
+          "height": 806.265625
+        },
+        {
+          "title": "Find your place to stay",
+          "x": 190,
+          "y": 2897.828125,
+          "width": 1220,
+          "height": 965.6875
+        },
+        {
+          "title": "Around the guesthouse",
+          "x": 0,
+          "y": 3863.515625,
+          "width": 1600,
+          "height": 844.53125
+        },
+        {
+          "title": "From the blog",
+          "x": 190,
+          "y": 4708.046875,
+          "width": 1220,
+          "height": 336.28125
+        }
+      ],
+      "imageCrops": [
+        {
+          "alt": "",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 0,
+          "y": 80,
+          "width": 1600,
+          "height": 920
+        },
+        {
+          "alt": "A Dorchester room with a double bed, mosquito net and tea tray",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 198,
+          "y": 1179.6875,
+          "width": 602,
+          "height": 411.9375
+        },
+        {
+          "alt": "A Dorchester double bed with white bedding, red accents and folded towels",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 800,
+          "y": 1591.625,
+          "width": 602,
+          "height": 411.9375
+        },
+        {
+          "alt": "A double bed beneath a mosquito net with a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 198,
+          "y": 2315.84375,
+          "width": 379.984375,
+          "height": 284.984375
+        },
+        {
+          "alt": "Folded towels on white bedding with red checked accents",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 609.984375,
+          "y": 2315.84375,
+          "width": 379.984375,
+          "height": 284.984375
+        },
+        {
+          "alt": "A double bed with white bedding and red accents beneath a mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 1021.96875,
+          "y": 2315.84375,
+          "width": 379.984375,
+          "height": 284.984375
+        },
+        {
+          "alt": "Double bed with a mosquito net and a tea tray beside it",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 198,
+          "y": 3143.796875,
+          "width": 374.65625,
+          "height": 249.765625
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 612.65625,
+          "y": 3143.796875,
+          "width": 374.671875,
+          "height": 249.78125
+        },
+        {
+          "alt": "Double bed with white bedding, red accents and a draped mosquito net",
+          "fit": "cover",
+          "position": "50% 50%",
+          "x": 1027.328125,
+          "y": 3143.796875,
+          "width": 374.65625,
+          "height": 249.765625
+        }
+      ],
+      "keyboardJourneys": 11,
+      "pointerJourneys": 6
+    }
+  ],
+  "errors": [],
+  "fixtureViews": [],
+  "productionFixtureExcluded": true,
+  "enlargedText": [
+    {
+      "width": 320,
+      "doubledRootText": true,
+      "longHeadingNoOverflow": true
+    },
+    {
+      "width": 375,
+      "doubledRootText": true,
+      "longHeadingNoOverflow": true
+    },
+    {
+      "width": 390,
+      "doubledRootText": true,
+      "longHeadingNoOverflow": true
+    }
+  ],
+  "imageFailureJourneys": 4,
+  "reducedMotionActions": "pass"
+}

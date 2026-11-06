@@ -1,0 +1,61 @@
+{
+  "views": [
+    {
+      "width": 390,
+      "heroHeight": 636,
+      "amenityColumns": 2,
+      "overlapPx": 48,
+      "headingOrder": "pass",
+      "allImagesDecoded": true,
+      "keyboardJourneys": 3,
+      "pointerBookingJourney": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "heroHeight": 608,
+      "amenityColumns": 2,
+      "overlapPx": 48,
+      "headingOrder": "pass",
+      "allImagesDecoded": true,
+      "keyboardJourneys": 3,
+      "pointerBookingJourney": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "heroHeight": 920,
+      "amenityColumns": 4,
+      "overlapPx": 48,
+      "headingOrder": "pass",
+      "allImagesDecoded": true,
+      "keyboardJourneys": 3,
+      "pointerBookingJourney": true,
+      "overflow": false
+    },
+    {
+      "width": 1600,
+      "heroHeight": 920,
+      "amenityColumns": 4,
+      "overlapPx": 48,
+      "headingOrder": "pass",
+      "allImagesDecoded": true,
+      "keyboardJourneys": 3,
+      "pointerBookingJourney": true,
+      "overflow": false
+    }
+  ],
+  "doubledTextAndLongHeadingNoOverflow": true,
+  "heroImageFailureFallback": "navy surface and usable CTA",
+  "reducedMotion": "pass",
+  "productionPreview": {
+    "widths": [
+      320,
+      1024
+    ],
+    "allImagesDecoded": true,
+    "overflow": false,
+    "developmentToolsExcluded": true
+  },
+  "pageErrors": []
+}

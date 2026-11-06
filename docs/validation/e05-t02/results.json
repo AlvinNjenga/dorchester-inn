@@ -1,0 +1,41 @@
+{
+  "views": [
+    {
+      "width": 390,
+      "navigationBounds": "pass",
+      "keyboardOpenCloseAndArrows": "pass",
+      "focusTrapAndReturn": "pass",
+      "backgroundHidden": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "navigationBounds": "pass",
+      "keyboardOpenCloseAndArrows": "pass",
+      "focusTrapAndReturn": "pass",
+      "backgroundHidden": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "navigationBounds": "pass",
+      "keyboardOpenCloseAndArrows": "pass",
+      "focusTrapAndReturn": "pass",
+      "backgroundHidden": true,
+      "overflow": false
+    },
+    {
+      "width": 1600,
+      "navigationBounds": "pass",
+      "keyboardOpenCloseAndArrows": "pass",
+      "focusTrapAndReturn": "pass",
+      "backgroundHidden": true,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "emulatedTouchSwipe": "pass; no accidental modal opening",
+  "reducedMotionAndDoubledText": "pass",
+  "imageFailureNavigation": "pass"
+}
