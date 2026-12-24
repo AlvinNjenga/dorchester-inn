@@ -11,7 +11,7 @@ export type Room = {
   price: { usd: number; kes: number; interval: 'night' }
 }
 
-// Owner-approved fixed prices, not exchange conversions. See
+// Owner-approved fixed nightly rates. See
 // docs/CATALOGUE_CONTENT_DECISIONS.md and docs/ROOM_IMAGE_AUDIT.md.
 export const rooms = [
   {
@@ -20,7 +20,7 @@ export const rooms = [
     photos: basicPhotos,
     inclusions: ['Double bed', 'Ensuite bathroom', 'Tea, coffee and water'],
     image: basicPhotos[0].image,
-    price: { usd: 15, kes: 1500, interval: 'night' },
+    price: { usd: 10, kes: 1000, interval: 'night' },
   },
   {
     slug: 'standard-double', title: 'Standard Double Room',
@@ -28,7 +28,7 @@ export const rooms = [
     photos: standardPhotos,
     inclusions: ['Double bed', 'Ensuite bathroom', 'Tea, coffee and water'],
     image: standardPhotos[0].image,
-    price: { usd: 20, kes: 2000, interval: 'night' },
+    price: { usd: 15, kes: 1300, interval: 'night' },
   },
   {
     slug: 'deluxe-double', title: 'Deluxe Double Room',
@@ -36,6 +36,6 @@ export const rooms = [
     photos: deluxePhotos,
     inclusions: [],
     image: deluxePhotos[0].image,
-    price: { usd: 60, kes: 6500, interval: 'night' },
+    price: { usd: 20, kes: 1600, interval: 'night' },
   },
 ] as const satisfies readonly Room[]

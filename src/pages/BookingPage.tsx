@@ -33,7 +33,7 @@ export default function BookingPage() {
         <div aria-live="polite" className="space-y-3">
           {preference.roomError && <p>We couldn’t recognise that room preference. Choose a room or tell the team what you need.</p>}
           {preference.dateError && <p>Please choose valid dates: arrival must be today or later, and departure must be after arrival. Invalid dates have not been included in your email draft.</p>}
-          {preference.room && <p>Room preference: <strong>{preference.room.title}</strong></p>}
+          {preference.room && <p>Room preference: <strong>{preference.room.title}</strong> — KES {preference.room.price.kes.toLocaleString('en-KE')} / USD ${preference.room.price.usd} per night</p>}
           {preference.arrival && <p>Stay dates: <strong>{preference.arrival} to {preference.departure}</strong></p>}
         </div>
         {preference.room && <img src={preference.room.image.src} alt={preference.room.image.alt} width={preference.room.image.width} height={preference.room.image.height} className="aspect-4/3 w-40 rounded-lg object-cover" />}

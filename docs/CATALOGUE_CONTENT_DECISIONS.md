@@ -8,11 +8,11 @@ Use the room/rates-page amounts, rather than the booking form amounts:
 
 | Tier | Approved USD amount | Kenyan-shilling amount |
 |---|---:|---|
-| Basic Double | $15 | KES 1,500 |
-| Standard Double | $20 | KES 2,000 |
-| Deluxe Double | $60 | KES 6,500 |
+| Basic Double | $10 | KES 1,000 |
+| Standard Double | $15 | KES 1,300 |
+| Deluxe Double | $20 | KES 1,600 |
 
-Display both US dollars and Kenyan shillings using these owner-supplied fixed amounts; they are not calculated exchange-rate equivalents. The owner confirmed all three rates are per night and corrected Deluxe from KES 7,000 to KES 6,500. Use “per night”; do not add a per-person claim. Tax treatment and meal inclusions remain unconfirmed.
+Rates are per night. The owner sets fixed prices in both currencies. Tax treatment and meal inclusions remain unconfirmed.
 
 ## Services and promotions
 
