@@ -7,7 +7,7 @@ import DesktopNavigation from '@/components/DesktopNavigation'
 export default function SiteHeader() {
   const location = useLocation()
   return (
-    <header className="relative z-30 rounded-b-lg bg-brand-logo text-surface">
+    <header className="relative z-30 bg-brand-logo text-surface">
       <div className="site-container flex min-h-20 flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3 lg:gap-y-0 lg:py-0">
         <Link to="/" aria-label="Dorchester Inn home" className="flex shrink-0 items-center gap-3 rounded-sm text-surface no-underline">
           <img src={logo} alt="" width={300} height={291} className="h-12 w-auto object-contain" />
