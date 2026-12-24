@@ -17,5 +17,5 @@ export const amenities = [
   { id: 'private-rooms', label: 'Private rooms', icon: 'bed' },
   { id: 'bar', label: 'In-house bar', icon: 'coffee' },
   { id: 'restaurant', label: 'Restaurant', icon: 'utensils' },
-  { id: 'lounge', label: 'Lounge access included', icon: 'armchair' },
+  { id: 'massage-chair', label: 'Massage chair', icon: 'armchair' },
 ] as const satisfies readonly Amenity[]

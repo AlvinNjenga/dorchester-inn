@@ -19,9 +19,9 @@ Implemented and reviewed 2 November 2026. The homepage now composes a room-photo
 
 | Use | Local file / source | Dimensions / decision |
 |---|---|---|
-| Hero | `src/assets/home/room-hero.jpg` from [original homepage photo](https://dorchesterinnke.com/wp-content/uploads/2024/04/Dorchester-Hotel-Kenya-room-2.jpg) | 1280 x 960, 111,031 bytes. Downloaded unchanged and visually inspected. Shows an actual source-site room; no tier is asserted. Decorative hero alt is empty because adjacent text introduces the property rather than describing the photo |
+| Hero | `src/assets/home/standard-double-room-hero.jpg` from [original homepage photo](https://dorchesterinnke.com/wp-content/uploads/2024/04/Dorchester-Hotel-Kenya-room-2.jpg) | 1280 x 960, 111,031 bytes. Downloaded unchanged and visually inspected. Shows an actual source-site room; no tier is asserted. Decorative hero alt is empty because adjacent text introduces the property rather than describing the photo |
 | First story | `src/assets/rooms/Dorchester-basic-double-room-2-1024x768.jpg` | Source-mapped Basic photograph, 1024 x 768; descriptive alt |
-| Second story | `src/assets/rooms/Double-Room-Photo-1024x768.jpg` | Shared Standard/Deluxe source photograph, 1024 x 768; descriptive alt; no distinct tier claim |
+| Second story | `src/assets/rooms/standard-double-room-photo-1024x768.jpg` | Shared Standard/Deluxe source photograph, 1024 x 768; descriptive alt; no distinct tier claim |
 
 Room provenance remains in [room image audit](../../ROOM_IMAGE_AUDIT.md). No Royal Suburbs rendering or Kinsley demo media is used on the homepage. No Lounge/Bar/Massage Chair photo is substituted while the owner prepares those assets. Source-site reuse is user-authorized; independent authorship/licensing verification was not performed.
 

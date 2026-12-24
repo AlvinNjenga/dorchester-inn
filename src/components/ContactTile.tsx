@@ -1,6 +1,6 @@
 import { useId } from 'react'
 import { Mail, MapPin, Phone } from 'lucide-react'
-import ActionLink from '@/components/ActionLink'
+import { Link } from 'react-router'
 
 const icons = { phone: Phone, email: Mail, address: MapPin }
 
@@ -17,15 +17,15 @@ export default function ContactTile({ icon, title, value, action, headingLevel: 
   const Icon = icons[icon]
 
   return (
-    <article aria-labelledby={headingId} className="flex min-w-0 flex-col items-center gap-4 rounded-lg border border-border bg-surface p-6 text-center shadow-card wrap-anywhere">
+    <article aria-labelledby={headingId} className="flex min-w-0 flex-col items-center gap-4 rounded-lg border border-border bg-surface p-6 text-center wrap-anywhere">
       <Icon aria-hidden="true" focusable="false" className="size-8 shrink-0 text-primary" strokeWidth={1.5} />
       <Heading id={headingId}>{title}</Heading>
       <p className="max-w-prose select-text">{value}</p>
       {action && (
         <div className="mt-auto max-w-full pt-2">
           {'href' in action
-            ? <ActionLink href={action.href}>{action.label}</ActionLink>
-            : <ActionLink to={action.to}>{action.label}</ActionLink>}
+            ? <a className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={action.href}>{action.label}</a>
+            : <Link className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" to={action.to}>{action.label}</Link>}
         </div>
       )}
     </article>

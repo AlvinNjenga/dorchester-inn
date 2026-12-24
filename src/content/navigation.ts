@@ -31,13 +31,7 @@ export const primaryNavigation: readonly NavigationItem[] = [
       ...services.map((service): NavigationLink => ({ label: service.title, to: `/services/${service.slug}` })),
     ],
   },
-  {
-    kind: 'group', id: 'bar', label: 'Our bar', to: '/our-bar',
-    children: [
-      { label: 'Our bar', to: '/our-bar' },
-      { label: 'Cocktail happy hour', to: '/cocktail-happy-hour' },
-    ],
-  },
+  { kind: 'link', id: 'bar', label: 'Our bar', to: '/our-bar' },
   {
     kind: 'group', id: 'discover', label: 'Discover',
     children: [
@@ -52,11 +46,6 @@ export const primaryNavigation: readonly NavigationItem[] = [
 
 export const bookingLink: NavigationLink = { label: 'Make a booking', to: '/make-a-booking' }
 
-// Reuse as secondary mobile links in E03-T03 and footer links in E03-T04.
-export const secondaryNavigation: readonly NavigationLink[] = [
-  { label: 'Leave a review', to: '/leave-a-review' },
-]
-
 // Overview destinations occur both beside and inside a disclosure. Keep one
 // entry per URL for the development index, preserving the top-level label.
 const destinations = primaryNavigation.flatMap((item): NavigationLink[] => {
@@ -66,7 +55,7 @@ const destinations = primaryNavigation.flatMap((item): NavigationLink[] => {
     : [...item.children]
 })
 const uniqueDestinations = new Map<NavigationLink['to'], NavigationLink>()
-for (const link of [...destinations, bookingLink, ...secondaryNavigation]) {
+for (const link of [...destinations, bookingLink]) {
   if (!uniqueDestinations.has(link.to)) uniqueDestinations.set(link.to, link)
 }
 
@@ -92,5 +81,5 @@ export const footerNavigationGroups: readonly {
   readonly links: readonly NavigationLink[]
 }[] = [
   { id: 'stay', label: 'Stay with us', links: [bookingLink, ...footerGroup('rooms'), ...footerGroup('services')] },
-  { id: 'explore', label: 'Explore and help', links: [footerDestination('/'), ...footerGroup('bar'), ...footerGroup('discover'), footerDestination('/contact'), ...secondaryNavigation] },
+  { id: 'explore', label: 'Explore and help', links: [footerDestination('/'), footerDestination('/our-bar'), ...footerGroup('discover'), footerDestination('/contact')] },
 ]

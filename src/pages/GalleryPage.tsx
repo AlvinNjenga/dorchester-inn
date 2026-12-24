@@ -7,10 +7,10 @@ import { galleryImages } from '@/content/gallery'
 export default function GalleryPage() {
   return (
     <>
-      <PageTitleBand title="Gallery" description="Take a closer look at the rooms at Dorchester Inn in Ruaraka, Nairobi." breadcrumbs={[{ label: 'Home', to: '/' }]} />
-      <section aria-labelledby="gallery-photos-title" className="site-container space-y-8 py-12 lg:py-20">
-        <SectionHeading id="gallery-photos-title" title="Inside our rooms" description="Browse our room photographs. Select a photograph to view it in full." />
-        <GalleryGrid items={galleryImages} />
+      <PageTitleBand title="Gallery" description="Explore the rooms, amenities and bar at Dorchester Inn in Ruaraka, Nairobi." breadcrumbs={[{ label: 'Home', to: '/' }]} />
+      <section aria-label="Guesthouse photographs" className="site-container space-y-8 pt-8 pb-12 lg:pt-12 lg:pb-20">
+
+        <GalleryGrid items={galleryImages} featured />
       </section>
       <section aria-labelledby="gallery-stay-title" className="bg-surface py-12 lg:py-20">
         <div className="site-container space-y-8">

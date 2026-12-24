@@ -9,8 +9,7 @@ export const faqGroups = [
   ] },
   { title: 'Facilities & food', items: [
     { question: 'Is there somewhere to eat and drink?', answer: 'There is an in-house bar and restaurant. Check serving times, dietary requests and meal inclusions with staff.', to: '/our-bar', label: 'Explore our bar' },
-    { question: 'Is lounge access included?', answer: 'Lounge access is included for staying guests, with no additional access charge.', to: '/services/lounge', label: 'Explore the lounge' },
-    { question: 'How long is a massage chair session?', answer: 'Sessions last 15–30 minutes. Staying guests receive a discount; ask staff for current prices and usage arrangements.', to: '/services/massage-chair', label: 'Massage chair information' },
+    { question: 'How long is a massage chair session?', answer: 'Sessions last 15 or 30 minutes. Staying guests receive a discount; ask staff for current prices and usage arrangements.', to: '/services/massage-chair', label: 'Massage chair information' },
     { question: 'What should I check before packing?', answer: 'Confirm Wi-Fi, laundry, towels, toiletries, luggage storage and any room requirements directly with the team.' },
   ] },
   { title: 'Getting here', items: [

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router'
-import { bookingLink, primaryNavigation, secondaryNavigation } from '@/content/navigation'
+import { bookingLink, primaryNavigation } from '@/content/navigation'
 import { isNavigationSectionActive } from '@/app/navigation'
 import MobileNavigationGroup from '@/components/MobileNavigationGroup'
 
@@ -79,7 +79,6 @@ export default function MobileNavigation() {
                 )}
               </li>
             ))}
-            {secondaryNavigation.map(link => <li key={link.to}><NavLink to={link.to} end className={linkClass} onClick={() => close(true)}>{link.label}</NavLink></li>)}
           </ul>
           <NavLink to={bookingLink.to} end onClick={() => close(true)} className="button-primary booking-button mt-4 max-w-full text-sm/normal">
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M6 3h12v18l-6-4-6 4V3Z" /></svg>

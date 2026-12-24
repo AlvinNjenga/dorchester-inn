@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Local design review screenshots
+/docs/design-review/*.png
+
+# Keep the unredacted key rack local. The site uses booking-keys.jpg.
+/src/assets/property/room-keys.jpg
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

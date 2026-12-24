@@ -19,20 +19,21 @@ export type StoryMosaicItem = {
 
 type StoryMosaicProps = {
   items: readonly StoryMosaicItem[]
+  open?: boolean
   headingLevel?: 'h2' | 'h3'
 }
 
-export default function StoryMosaic({ items, headingLevel = 'h2' }: StoryMosaicProps) {
+export default function StoryMosaic({ items, headingLevel = 'h2', open = false }: StoryMosaicProps) {
   const instanceId = useId()
 
   if (items.length === 0) return null
 
   return (
-    <div className="rounded-xl bg-surface p-2 shadow-card">
+    <div className={open ? 'space-y-12 lg:space-y-16' : 'rounded-xl bg-surface p-2 shadow-card'}>
       {items.map((item, index) => {
         const headingId = `${instanceId}-${item.id}`
         return (
-          <section key={item.id} aria-labelledby={headingId} className="grid min-w-0 md:grid-cols-2">
+          <section key={item.id} aria-labelledby={headingId} className={cn('grid min-w-0 md:grid-cols-2', open && 'gap-6 lg:gap-12')}>
             <div className={cn('relative aspect-4/3 min-w-0 self-stretch md:aspect-auto md:min-h-80', index % 2 === 1 && 'md:col-start-2 md:row-start-1')}>
               {'src' in item.image ? (
                 <img
@@ -50,7 +51,7 @@ export default function StoryMosaic({ items, headingLevel = 'h2' }: StoryMosaicP
                 </div>
               )}
             </div>
-            <div className={cn('min-w-0 self-center space-y-6 p-6 wrap-anywhere lg:p-12', index % 2 === 1 && 'md:col-start-1 md:row-start-1')}>
+            <div className={cn(cn('min-w-0 self-center space-y-6 wrap-anywhere', open ? 'py-4' : 'p-6 lg:p-12'), index % 2 === 1 && 'md:col-start-1 md:row-start-1')}>
               <SectionHeading id={headingId} title={item.title} as={headingLevel} align="left" />
               {item.paragraphs.length > 0 && (
                 <div className="max-w-prose space-y-4">

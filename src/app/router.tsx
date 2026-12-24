@@ -34,7 +34,7 @@ export const router = createBrowserRouter([
             path: '__service-sample/:sampleSlug',
             handle: { fullWidth: true },
             loader: ({ params }: { params: { sampleSlug?: string } }) => {
-              if (!['lounge', 'massage-chair', 'content-check', 'minimal'].includes(params.sampleSlug ?? '')) {
+              if (!['massage-chair', 'content-check', 'minimal'].includes(params.sampleSlug ?? '')) {
                 throw new Response('Development sample not found', { status: 404 })
               }
               return null
@@ -67,18 +67,9 @@ export const router = createBrowserRouter([
             lazy: async () => ({ Component: (await import('@/pages/BarPage')).default }),
           },
           {
-            path: 'cocktail-happy-hour',
-            handle: { fullWidth: true },
-            lazy: async () => ({ Component: (await import('@/pages/HappyHourPage')).default }),
-          },
-          {
             path: 'about-us',
             handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/AboutPage')).default }),
-          },
-          {
-            path: 'leave-a-review',
-            lazy: async () => ({ Component: (await import('@/pages/ReviewPage')).default }),
           },
           {
             path: 'blog',
@@ -90,6 +81,7 @@ export const router = createBrowserRouter([
           },
           {
             path: 'contact',
+            handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/ContactPage')).default }),
           },
           {

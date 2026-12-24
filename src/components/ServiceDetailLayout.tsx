@@ -16,7 +16,7 @@ export default function ServiceDetailLayout({ service, contactAction }: ServiceD
   return (
     <>
       <PageTitleBand title={service.title} breadcrumbs={[{ label: 'Home', to: '/' }, { label: 'Services', to: '/services' }]} />
-      <div className="site-container space-y-12 py-12 lg:space-y-16 lg:py-20">
+      <div className="site-container space-y-10 pt-8 pb-12 lg:space-y-12 lg:pt-12 lg:pb-20">
         <div className={cn('grid min-w-0 items-start gap-8 lg:gap-12', service.image && 'lg:grid-cols-2')}>
           {service.image && (
             <img src={service.image.src} alt={service.image.alt} width={service.image.width} height={service.image.height} loading="lazy" decoding="async" className="aspect-4/3 w-full rounded-lg object-cover" />

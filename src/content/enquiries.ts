@@ -3,7 +3,6 @@ import { rooms } from '@/content/rooms'
 export const enquiryLinks = {
   booking: 'https://dorchesterinnke.com/booking-enquiry/',
   contact: 'https://dorchesterinnke.com/contact-us/',
-  feedback: 'https://dorchesterinnke.com/reviews/',
 } as const
 
 function validDate(value: string | null) {

@@ -1,12 +1,12 @@
-import heroPhoto from '@/assets/home/room-hero.jpg'
+import heroPhoto from '@/assets/home/standard-double-room-hero.jpg'
 import basicRoomPhoto from '@/assets/rooms/Dorchester-basic-double-room-2-1024x768.jpg'
-import doubleRoomPhoto from '@/assets/rooms/Double-Room-Photo-1024x768.jpg'
+import doubleRoomPhoto from '@/assets/rooms/standard-double-room-photo-1024x768.jpg'
 import type { StoryMosaicItem } from '@/components/StoryMosaic'
-import { galleryImages } from './gallery'
+import { standardPhotos, amenityPhotos } from './gallery'
 
 // Select the homepage preview from the shared full Gallery catalogue.
 // No distinct Standard/Deluxe room claim; see docs/ROOM_IMAGE_AUDIT.md.
-export const homeGallery = galleryImages.filter(item => ['basic-room', 'bed-details', 'double-room'].includes(item.id))
+export const homeGallery = [standardPhotos[1], ...amenityPhotos]
 
 export type HomeFeedback = { id: string; quote: string; attribution: string }
 // Add only quotations and attribution approved for public reuse. An empty list
@@ -16,7 +16,7 @@ export const homeFeedback: readonly HomeFeedback[] = []
 export const homeSections = {
   gallery: { title: 'Take a look inside', description: 'Explore photographs of Dorchester Inn’s rooms before planning your stay.' },
   rooms: { title: 'Find your place to stay', description: 'Compare our three double-room options. Contact the team to request a stay; staff will confirm availability and booking details.' },
-  services: { title: 'Around the guesthouse', description: 'Explore the lounge, massage chair and in-house bar, and contact the team for practical details.' },
+  services: { title: 'Around the guesthouse', description: 'Explore the massage chair and in-house bar, and contact the team for practical details.' },
   publications: { title: 'From the blog', description: 'Explore Dorchester Inn’s blog for ideas and stories to accompany your Nairobi visit.' },
 } as const
 
@@ -34,7 +34,7 @@ export const homeStories = [
   {
     id: 'welcome',
     title: 'Make yourself at home in Nairobi',
-    paragraphs: ['Dorchester Inn offers private rooms for backpackers and budget travellers in Ruaraka, Nairobi. An in-house bar, restaurant and included lounge access are part of the guesthouse experience.'],
+    paragraphs: ['Dorchester Inn offers private rooms for backpackers and budget travellers in Ruaraka, Nairobi. You can have a meal at our restaurant or play a game of pool in the bar.'],
     image: { src: basicRoomPhoto, alt: 'A Dorchester room with a double bed, mosquito net and tea tray', width: 1024, height: 768 },
     action: { label: 'Explore our services', to: '/services' },
   },

@@ -14,7 +14,7 @@ import ContactTile from '@/components/ContactTile'
 import { amenities } from '@/content/catalogue'
 import { rooms } from '@/content/rooms'
 import { serviceCatalogue } from '@/content/services'
-import doubleRoomPhoto from '@/assets/double-room-photo.webp'
+import doubleRoomPhoto from '@/assets/standard-double-room-photo.webp'
 import royalSuburbs from '@/assets/royal-suburbs.webp'
 
 export default function StyleSamplePage() {
@@ -46,7 +46,6 @@ export default function StyleSamplePage() {
         <div className="space-y-3">
           <h3>Service-detail development previews</h3>
           <ul className="list-disc space-y-2 pl-5">
-            <li><Link to="/__service-sample/lounge">Lounge detail preview</Link></li>
             <li><Link to="/__service-sample/massage-chair">Massage Chair detail preview</Link></li>
             <li><Link to="/__service-sample/content-check">Long content and image fixture</Link></li>
             <li><Link to="/__service-sample/minimal">Missing optional content preview</Link></li>
@@ -55,7 +54,7 @@ export default function StyleSamplePage() {
       </section>
 
       <section aria-labelledby="sample-catalogue-grid" className="space-y-8">
-        <SectionHeading id="sample-catalogue-grid" title="Room cards" description="Room catalogue preview with owner-approved nightly prices in US dollars and Kenyan shillings. Standard and Deluxe use the same photograph as their original room pages." />
+        <SectionHeading id="sample-catalogue-grid" title="Room cards" description="Room catalogue preview with owner-approved nightly prices in US dollars and Kenyan shillings." />
         <CatalogueGrid>
           {rooms.map((room) => (
             <RoomCard key={room.slug} room={room} />
@@ -64,7 +63,7 @@ export default function StyleSamplePage() {
       </section>
 
       <section aria-labelledby="sample-service-cards" className="space-y-8">
-        <SectionHeading id="sample-service-cards" title="Services" description="Development catalogue preview. Lounge, Massage Chair and Bar photographs will be supplied later." />
+        <SectionHeading id="sample-service-cards" title="Services" description="Development catalogue preview." />
         <CatalogueGrid>
           {serviceCatalogue.map((service) => <ServiceCard key={service.slug} service={service} />)}
         </CatalogueGrid>
@@ -90,7 +89,7 @@ export default function StyleSamplePage() {
             description: `${rooms[0].description} ${businessInfo.description} Contact the team with questions before making a stay request.`,
           }} />
           <ServiceCard service={{ ...serviceCatalogue[0], practicalDetails: [] }} />
-          <AmenityTile amenity={{ id: 'sample-long-lounge-label', icon: 'armchair', label: 'Lounge access included with your stay at Dorchester Inn' }} />
+          <AmenityTile amenity={{ id: 'sample-long-chair-label', icon: 'armchair', label: 'Massage chair sessions for guests at Dorchester Inn' }} />
         </CatalogueGrid>
       </section>
 

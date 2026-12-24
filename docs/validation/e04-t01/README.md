@@ -1,6 +1,6 @@
 # E04-T01 section primitive review
 
-Final review, 30 October 2026: the user supplied `double-room-photo.webp` (768 x 576) and `royal-suburbs.webp` (500 x 386) for the development mosaic, in that order. Both are copied into `src/assets`. All four viewport checks and captures have been refreshed with these images; the browser check verifies both images decode with the expected natural dimensions. Royal Suburbs is an architectural rendering; using it in the development sample does not establish it as a Dorchester property photo or approve it for production.
+Final review, 30 October 2026: the user supplied `standard-double-room-photo.webp` (768 x 576) and `royal-suburbs.webp` (500 x 386) for the development mosaic, in that order. Both are copied into `src/assets`. All four viewport checks and captures have been refreshed with these images; the browser check verifies both images decode with the expected natural dimensions. Royal Suburbs is an architectural rendering; using it in the development sample does not establish it as a Dorchester property photo or approve it for production.
 
 Reviewed 30 October 2026 on the development-only `/__style-sample` route in local Chrome. Implementation: ActionLink, ActionButton, SectionHeading, PageTitleBand and StoryMosaic. The sample composes them with short/long Dorchester copy, optional fields omitted and shared spacing utilities. Product pages retain their existing constrained main layout; full-width sections are opt-in through a route handle.
 
