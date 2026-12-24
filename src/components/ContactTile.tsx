@@ -1,8 +1,8 @@
 import { useId } from 'react'
-import { Mail, MapPin, Phone } from 'lucide-react'
+import { MessageCircle, MapPin, Phone } from 'lucide-react'
 import { Link } from 'react-router'
 
-const icons = { phone: Phone, email: Mail, address: MapPin }
+const icons = { phone: Phone, whatsapp: MessageCircle, address: MapPin }
 
 type ContactTileProps = {
   icon: keyof typeof icons

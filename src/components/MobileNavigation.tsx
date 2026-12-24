@@ -1,3 +1,4 @@
+import { MessageCircle } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router'
 import { bookingLink, primaryNavigation } from '@/content/navigation'
@@ -80,10 +81,10 @@ export default function MobileNavigation() {
               </li>
             ))}
           </ul>
-          <NavLink to={bookingLink.to} end onClick={() => close(true)} className="button-primary booking-button mt-4 max-w-full text-sm/normal">
-            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M6 3h12v18l-6-4-6 4V3Z" /></svg>
+          <a href={bookingLink.href} onClick={() => close(true)} className="button-primary booking-button mt-4 max-w-full text-sm/normal">
+            <MessageCircle aria-hidden="true" size={16} />
             {bookingLink.label}
-          </NavLink>
+          </a>
         </>}
       </nav>
     </div>

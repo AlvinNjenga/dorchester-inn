@@ -1,3 +1,4 @@
+import { stayUrl } from '@/content/enquiries'
 import PageTitleBand from '@/components/PageTitleBand'
 import GalleryGrid from '@/components/GalleryGrid'
 import SectionHeading from '@/components/SectionHeading'
@@ -17,7 +18,7 @@ export default function GalleryPage() {
           <SectionHeading id="gallery-stay-title" title="Plan your stay" description="Explore our rooms or contact the team with questions. Staff will confirm availability and the details of your booking." />
           <div className="flex flex-wrap justify-center gap-4">
             <ActionLink to="/rooms">Explore our rooms</ActionLink>
-            <ActionLink to="/make-a-booking">Request a stay</ActionLink>
+            <ActionLink href={stayUrl()}>Request a stay on WhatsApp</ActionLink>
             <ActionLink to="/contact">Contact the team</ActionLink>
           </div>
         </div>

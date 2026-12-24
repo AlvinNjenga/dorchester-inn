@@ -1,7 +1,8 @@
+import { whatsappUrl } from '@/content/enquiries'
 import { Link, NavLink } from 'react-router'
 import logo from '@/assets/dorchester-logo.jpg'
 import { businessInfo } from '@/content/business'
-import { footerNavigationGroups } from '@/content/navigation'
+import { bookingLink, footerNavigationGroups } from '@/content/navigation'
 
 const linkClass = 'inline-flex min-h-11 max-w-full items-center rounded-sm py-2 text-sm/normal text-surface no-underline underline-offset-4 hover:text-gold hover:underline focus-visible:text-gold aria-[current=page]:text-gold aria-[current=page]:underline wrap-anywhere'
 const headingClass = 'font-body text-base/normal font-semibold tracking-wide text-surface'
@@ -23,6 +24,7 @@ export default function SiteFooter() {
           <nav key={group.id} aria-labelledby={`footer-${group.id}-title`} className="min-w-0">
             <h2 id={`footer-${group.id}-title`} className={headingClass}>{group.label}</h2>
             <ul role="list" className="mt-6">
+              {group.id === 'stay' && <li><a href={bookingLink.href} className={linkClass}>Request a stay on WhatsApp</a></li>}
               {group.links.map(link => <li key={link.to}>
                 <NavLink to={link.to} end className={linkClass}>{link.label}</NavLink>
               </li>)}
@@ -36,7 +38,7 @@ export default function SiteFooter() {
             <p className="mx-auto max-w-prose md:mx-0">{businessInfo.address}</p>
             <ul role="list">
               <li><a href={businessInfo.phone.href} className={linkClass}>{businessInfo.phone.label}</a></li>
-              <li><a href={businessInfo.email.href} className={linkClass}>{businessInfo.email.label}</a></li>
+              <li><a href={whatsappUrl} className={linkClass}>WhatsApp us</a></li>
             </ul>
           </address>
           <Link to="/contact" className={`${linkClass} mt-2`}>Contact us</Link>

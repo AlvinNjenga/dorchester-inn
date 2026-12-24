@@ -1,8 +1,10 @@
+import { stayUrl } from './enquiries'
+
 // Conservative migration of the original FAQ topics. Operational policies that
 // conflict with pending owner decisions are routed to staff, not republished.
 export const faqGroups = [
   { title: 'Booking & stays', items: [
-    { question: 'How do I request a room?', answer: 'Email or call with your dates, guest count and preferred tier. Staff must confirm availability and your booking.', to: '/make-a-booking', label: 'Request a stay' },
+    { question: 'How do I request a room?', answer: 'Message us on WhatsApp or call with your dates, guest count and preferred tier. Staff must confirm availability and your booking.', href: stayUrl(), label: 'Request a stay on WhatsApp' },
     { question: 'Which rooms can I choose from?', answer: 'Compare Basic, Standard and Deluxe Double rooms, with nightly rates in USD and KES.', to: '/rooms', label: 'Compare rooms' },
     { question: 'Can I arrange a group stay?', answer: 'Discuss your group size and dates with staff before making plans.' },
     { question: 'What are the payment, cancellation and arrival policies?', answer: 'Ask staff to confirm payment arrangements, cancellation terms and check-in/check-out times for your stay. Discuss early or late arrival before travelling.' },

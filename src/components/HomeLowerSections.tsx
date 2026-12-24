@@ -1,3 +1,4 @@
+import BookRoomButton from '@/components/BookRoomButton'
 import { Link } from 'react-router'
 import { useId } from 'react'
 import ActionLink from '@/components/ActionLink'
@@ -34,6 +35,6 @@ export default function HomeLowerSections() {
       <GalleryGrid items={homeGallery} featured />
     </div></section>
     {homeFeedback.length > 0 && <section className="site-container space-y-8 py-12 lg:py-20" aria-labelledby="home-feedback-title"><h2 id="home-feedback-title">Feedback from our guests</h2>{homeFeedback.map(item => <figure key={item.id}><blockquote>{item.quote}</blockquote><figcaption>{item.attribution}</figcaption></figure>)}</section>}
-    <section className="site-container py-12 lg:py-16" aria-labelledby="home-stay-title"><div className="max-w-2xl space-y-5"><h2 id="home-stay-title">Planning your Nairobi stay?</h2><p className="max-w-xl">Choose a room and share your dates with the team. Your booking is confirmed by staff.</p><ActionLink to="/make-a-booking">Request a stay</ActionLink></div></section>
+    <section className="site-container py-12 lg:py-16" aria-labelledby="home-stay-title"><div className="max-w-2xl space-y-5"><h2 id="home-stay-title">Planning your Nairobi stay?</h2><p className="max-w-xl">Choose a room and share your dates with the team. Your booking is confirmed by staff.</p><BookRoomButton /></div></section>
   </>
 }

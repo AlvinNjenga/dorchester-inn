@@ -1,3 +1,4 @@
+import { stayUrl } from '@/content/enquiries'
 import { data, useParams } from 'react-router'
 import PageTitleBand from '@/components/PageTitleBand'
 import SectionHeading from '@/components/SectionHeading'
@@ -24,7 +25,7 @@ export default function RoomDetailsPage() {
         <section className="min-w-0 space-y-6 rounded-lg bg-surface p-6 md:p-8" aria-labelledby="room-overview">
           <h2 id="room-overview">Your stay</h2>
           <p className="font-semibold text-primary">USD ${room.price.usd} / KES {room.price.kes.toLocaleString('en-KE')} per night</p>
-          <ActionLink to={`/make-a-booking?room=${room.slug}`}>Request this room</ActionLink><p>{room.description}</p><p>These are fixed listed amounts. Staff will confirm the total price, taxes, occupancy and meal arrangements for your dates.</p>
+          <ActionLink href={stayUrl(room)}>Request via WhatsApp</ActionLink><p>{room.description}</p><p>These are fixed listed amounts. Staff will confirm the total price, taxes, occupancy and meal arrangements for your dates.</p>
           {room.inclusions.length > 0 ? <><h3>Room features</h3><ul className="list-disc space-y-2 pl-5">{room.inclusions.map(item => <li key={item}>{item}</li>)}</ul></> : <p>Ask the team which kitchen supplies are provided for your stay.</p>}
 
         </section>

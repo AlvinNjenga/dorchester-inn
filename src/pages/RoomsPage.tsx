@@ -1,3 +1,4 @@
+import { stayUrl } from '@/content/enquiries'
 import PageTitleBand from '@/components/PageTitleBand'
 import CatalogueGrid from '@/components/CatalogueGrid'
 import RoomCard from '@/components/RoomCard'
@@ -9,7 +10,7 @@ export default function RoomsPage() {
     <PageTitleBand title="Rooms" description="Three double-room options for your Nairobi stay." breadcrumbs={[{ label: 'Home', to: '/' }]} />
     <div className="site-container space-y-12 pt-8 pb-12 lg:space-y-16 lg:pt-12 lg:pb-20">
       <section aria-label="Room options" className="space-y-8">
-        <CatalogueGrid>{rooms.map(room => <div key={room.slug} className="flex min-w-0 flex-col gap-4 [&>article]:flex-1"><RoomCard room={room} headingLevel="h2" showInclusions editorial /><ActionLink to={`/make-a-booking?room=${room.slug}`} aria-label={`Request ${room.title}`}>Request this room</ActionLink></div>)}</CatalogueGrid>
+        <CatalogueGrid>{rooms.map(room => <div key={room.slug} className="flex min-w-0 flex-col gap-4 [&>article]:flex-1"><RoomCard room={room} headingLevel="h2" showInclusions editorial /><ActionLink href={stayUrl(room)} aria-label={`Request ${room.title} via WhatsApp`}>Request via WhatsApp</ActionLink></div>)}</CatalogueGrid>
       </section>
       <section aria-labelledby="room-details" className="space-y-5 rounded-lg bg-surface p-6 md:p-8">
         <h2 id="room-details">Before you request a stay</h2>

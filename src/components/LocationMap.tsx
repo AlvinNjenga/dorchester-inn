@@ -15,7 +15,7 @@ export default function LocationMap({ fullWidth = false }: { fullWidth?: boolean
       />
       <div className={cn('flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between', fullWidth && 'site-container')}>
         <div className="max-w-2xl space-y-3">
-          <h2 id="contact-map">Find us in Nairobi</h2>
+          <h2 id="contact-map">Find us</h2>
           <p>{businessInfo.address}</p>
         </div>
         <ActionLink className="shrink-0" href="https://www.google.com/maps/dir/?api=1&destination=Dorchester+Inn%2C+Nairobi%2C+Kenya&destination_place_id=ChIJFXmrEzIVLxgRfA_jI9ygzgk">

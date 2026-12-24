@@ -1,4 +1,5 @@
-import { Link, NavLink, useLocation } from 'react-router'
+import { MessageCircle } from 'lucide-react'
+import { Link, useLocation } from 'react-router'
 import logo from '@/assets/dorchester-logo.jpg'
 import { bookingLink } from '@/content/navigation'
 import MobileNavigation from '@/components/MobileNavigation'
@@ -17,10 +18,10 @@ export default function SiteHeader() {
         {/* Reset disclosure state for all route changes, including history. */}
         <DesktopNavigation key={location.key} />
 
-        <NavLink to={bookingLink.to} end className="button-primary booking-button hidden max-w-full shrink-0 px-6 text-sm/normal tracking-wide lg:inline-flex">
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M6 3h12v18l-6-4-6 4V3Z" /></svg>
+        <a href={bookingLink.href} className="button-primary booking-button hidden max-w-full shrink-0 px-6 text-sm/normal tracking-wide lg:inline-flex">
+          <MessageCircle aria-hidden="true" size={16} />
           {bookingLink.label}
-        </NavLink>
+        </a>
 
         <MobileNavigation />
       </div>

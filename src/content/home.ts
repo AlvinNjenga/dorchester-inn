@@ -20,11 +20,11 @@ export const homeSections = {
 } as const
 
 // Original homepage image source and approved copy decisions are recorded in
-// docs/validation/e04-t04/README.md. No luxury/rating/availability claims.
+// docs/validation/e04-t04/README.md.
 export const homeHero = {
   image: { src: heroPhoto, width: 1280, height: 960 },
   eyebrow: 'Dorchester Inn · Ruaraka, Nairobi',
-  title: 'Private rooms. A Nairobi welcome.',
+  title: 'Private Rooms. Affordable luxury',
   description: 'A guesthouse for backpackers and budget travellers, with an in-house bar and restaurant.',
   confirmation: 'Request your stay with the team. Availability and your booking are confirmed by staff.',
 }
@@ -32,7 +32,7 @@ export const homeHero = {
 export const homeStories = [
   {
     id: 'welcome',
-    title: 'Make yourself at home in Nairobi',
+    title: 'Make yourself at home',
     paragraphs: ['Dorchester Inn offers private rooms for backpackers and budget travellers in Ruaraka, Nairobi. You can have a meal at our restaurant or play a game of pool in the bar.'],
     image: { src: basicRoomPhoto, alt: 'A Dorchester room with a double bed, mosquito net and tea tray', width: 1024, height: 768 },
     action: { label: 'Explore our services', to: '/services' },

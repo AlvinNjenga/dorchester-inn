@@ -1,3 +1,4 @@
+import { stayUrl } from './enquiries'
 import { rooms } from './rooms'
 import { services } from './services'
 
@@ -43,7 +44,7 @@ export const primaryNavigation: readonly NavigationItem[] = [
   { kind: 'link', id: 'contact', label: 'Contact us', to: '/contact' },
 ]
 
-export const bookingLink: NavigationLink = { label: 'Make a booking', to: '/make-a-booking' }
+export const bookingLink = { label: 'WhatsApp us', href: stayUrl() }
 
 // Overview destinations occur both beside and inside a disclosure. Keep one
 // entry per URL for the development index, preserving the top-level label.
@@ -54,7 +55,7 @@ const destinations = primaryNavigation.flatMap((item): NavigationLink[] => {
     : [...item.children]
 })
 const uniqueDestinations = new Map<NavigationLink['to'], NavigationLink>()
-for (const link of [...destinations, bookingLink]) {
+for (const link of destinations) {
   if (!uniqueDestinations.has(link.to)) uniqueDestinations.set(link.to, link)
 }
 
@@ -79,6 +80,6 @@ export const footerNavigationGroups: readonly {
   readonly label: string
   readonly links: readonly NavigationLink[]
 }[] = [
-  { id: 'stay', label: 'Stay with us', links: [bookingLink, ...footerGroup('rooms'), ...footerGroup('services')] },
+  { id: 'stay', label: 'Stay with us', links: [...footerGroup('rooms'), ...footerGroup('services')] },
   { id: 'explore', label: 'Explore and help', links: [footerDestination('/'), footerDestination('/our-bar'), ...footerGroup('discover'), footerDestination('/contact')] },
 ]

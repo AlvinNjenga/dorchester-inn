@@ -1,7 +1,7 @@
+import BookRoomButton from '@/components/BookRoomButton'
 import { useRef, useState } from 'react'
 import { Pause, Play } from 'lucide-react'
 import heroVideo from '@/assets/home/hero.mp4'
-import ActionLink from '@/components/ActionLink'
 import { businessInfo } from '@/content/business'
 import { homeHero } from '@/content/home'
 
@@ -41,7 +41,7 @@ export default function HomeHero() {
         <h1 id="home-title" className="mx-auto max-w-4xl text-hero text-surface">{homeHero.title}</h1>
         <p className="mx-auto max-w-prose">{homeHero.description}</p>
         <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-          <ActionLink to="/make-a-booking">Request a stay</ActionLink>
+          <BookRoomButton />
           <a href={businessInfo.phone.href} className="rounded-sm px-2 py-3 font-medium text-surface">Call {businessInfo.phone.label}</a>
         </div>
         <p className="mx-auto max-w-prose text-sm/normal">{homeHero.confirmation}</p>

@@ -1,3 +1,4 @@
+import { whatsappUrl } from '@/content/enquiries'
 import { useState } from 'react'
 import { Link } from 'react-router'
 import ActionButton from '@/components/ActionButton'
@@ -37,10 +38,10 @@ export default function StyleSamplePage() {
       </section>
 
       <section aria-labelledby="sample-contact-tiles" className="space-y-8">
-        <SectionHeading id="sample-contact-tiles" title="Contact Dorchester Inn" description="Call or email the team with questions. Contact details can be selected and copied." />
+        <SectionHeading id="sample-contact-tiles" title="Contact Dorchester Inn" description="Call or WhatsApp the team with questions. Contact details can be selected and copied." />
         <CatalogueGrid>
           <ContactTile icon="phone" title="Phone" value={businessInfo.phone.label} action={{ label: 'Call Dorchester Inn', href: businessInfo.phone.href }} />
-          <ContactTile icon="email" title="Email" value={businessInfo.email.label} action={{ label: 'Email Dorchester Inn', href: businessInfo.email.href }} />
+          <ContactTile icon="whatsapp" title="WhatsApp" value={businessInfo.phone.label} action={{ label: 'Message on WhatsApp: Dorchester Inn', href: whatsappUrl }} />
           <ContactTile icon="address" title="Address" value={businessInfo.address} />
         </CatalogueGrid>
         <div className="space-y-3">
@@ -111,7 +112,7 @@ export default function StyleSamplePage() {
           <SectionHeading
             as="h3"
             title="Contact Dorchester Inn with questions about your stay in Nairobi"
-            description={`Find us at ${businessInfo.address} You can contact the team by phone or email with questions before your visit.`}
+            description={`Find us at ${businessInfo.address} You can contact the team by phone or WhatsApp with questions before your visit.`}
           />
         </div>
       </section>
@@ -133,7 +134,7 @@ export default function StyleSamplePage() {
               title: 'Contact Dorchester Inn with questions before travelling to Ruaraka',
               paragraphs: [
                 `Dorchester Inn is located at ${businessInfo.address}`,
-                'Contact the team by phone or email with questions about your stay. You can also browse the rooms and services pages to find the information you need before making a stay request.',
+                'Contact the team by phone or WhatsApp with questions about your stay. You can also browse the rooms and services pages to find the information you need before making a stay request.',
               ],
               image: { src: royalSuburbs, alt: 'Architectural rendering of Royal Suburbs by TSAVO', width: 500, height: 386 },
             },
@@ -191,7 +192,7 @@ export default function StyleSamplePage() {
         <div className="flex flex-wrap items-start gap-4">
           <ActionLink to="/rooms">Explore rooms</ActionLink>
           <ActionLink href={businessInfo.phone.href}>Call Dorchester Inn</ActionLink>
-          <ActionLink href={businessInfo.email.href}>Email Dorchester Inn about your stay and any questions before travelling</ActionLink>
+          <ActionLink href={whatsappUrl}>Message on WhatsApp: Dorchester Inn about your stay and any questions before travelling</ActionLink>
         </div>
         <div className="grid max-w-article gap-6 md:grid-cols-2">
           <div className="space-y-2">
