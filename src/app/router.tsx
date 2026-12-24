@@ -17,16 +17,6 @@ export const router = createBrowserRouter([
         ErrorBoundary: RouteError,
         children: [
           ...(import.meta.env.DEV ? [{
-            path: '__home-sample/:newsState',
-            handle: { fullWidth: true },
-            loader: ({ params }: { params: { newsState?: string } }) => {
-              if (!['loading', 'empty', 'error'].includes(params.newsState ?? '')) {
-                throw new Response('Development sample not found', { status: 404 })
-              }
-              return null
-            },
-            lazy: async () => ({ Component: (await import('@/pages/HomeResilienceSamplePage')).default }),
-          }, {
             path: '__style-sample',
             handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/StyleSamplePage')).default }),
@@ -70,14 +60,6 @@ export const router = createBrowserRouter([
             path: 'about-us',
             handle: { fullWidth: true },
             lazy: async () => ({ Component: (await import('@/pages/AboutPage')).default }),
-          },
-          {
-            path: 'blog',
-            lazy: async () => ({ Component: (await import('@/pages/BlogPage')).default }),
-          },
-          {
-            path: 'blog/:slug',
-            lazy: async () => ({ Component: (await import('@/pages/ArticlePage')).default }),
           },
           {
             path: 'contact',

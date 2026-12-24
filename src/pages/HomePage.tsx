@@ -1,5 +1,4 @@
 import LocationMap from '@/components/LocationMap'
-import type { ReactNode } from 'react'
 import AmenityTile from '@/components/AmenityTile'
 import HomeHero from '@/components/HomeHero'
 import StoryMosaic from '@/components/StoryMosaic'
@@ -7,7 +6,7 @@ import HomeLowerSections from '@/components/HomeLowerSections'
 import { homeStories } from '@/content/home'
 import { amenities } from '@/content/catalogue'
 
-export default function HomePage({ publications }: { publications?: ReactNode }) {
+export default function HomePage() {
   return (
     <>
       <div className="grid grid-cols-1 grid-rows-[auto_3rem_auto]">
@@ -21,7 +20,7 @@ export default function HomePage({ publications }: { publications?: ReactNode })
       <div className="site-container py-12 lg:py-20">
         <StoryMosaic items={homeStories} />
       </div>
-      <HomeLowerSections publications={publications} />
+      <HomeLowerSections />
       <div className="site-container pb-12 lg:pb-20">
         <LocationMap />
       </div>

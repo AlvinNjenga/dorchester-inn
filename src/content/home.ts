@@ -17,7 +17,6 @@ export const homeSections = {
   gallery: { title: 'Take a look inside', description: 'Explore photographs of Dorchester Inn’s rooms before planning your stay.' },
   rooms: { title: 'Find your place to stay', description: 'Compare our three double-room options. Contact the team to request a stay; staff will confirm availability and booking details.' },
   services: { title: 'Around the guesthouse', description: 'Explore the massage chair and in-house bar, and contact the team for practical details.' },
-  publications: { title: 'From the blog', description: 'Explore Dorchester Inn’s blog for ideas and stories to accompany your Nairobi visit.' },
 } as const
 
 // Original homepage image source and approved copy decisions are recorded in

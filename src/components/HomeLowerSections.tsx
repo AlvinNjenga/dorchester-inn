@@ -6,10 +6,8 @@ import GalleryGrid from '@/components/GalleryGrid'
 import { rooms } from '@/content/rooms'
 import { homeFeedback, homeGallery } from '@/content/home'
 import { serviceCatalogue } from '@/content/services'
-import HomePublications from '@/components/HomePublications'
-import type { ReactNode } from 'react'
 
-export default function HomeLowerSections({ publications }: { publications?: ReactNode }) {
+export default function HomeLowerSections() {
   const patternId = useId()
   return <>
     <section className="site-container py-12 lg:py-20" aria-labelledby="home-rooms-title">
@@ -36,6 +34,6 @@ export default function HomeLowerSections({ publications }: { publications?: Rea
       <GalleryGrid items={homeGallery} featured />
     </div></section>
     {homeFeedback.length > 0 && <section className="site-container space-y-8 py-12 lg:py-20" aria-labelledby="home-feedback-title"><h2 id="home-feedback-title">Feedback from our guests</h2>{homeFeedback.map(item => <figure key={item.id}><blockquote>{item.quote}</blockquote><figcaption>{item.attribution}</figcaption></figure>)}</section>}
-    <section className="site-container grid gap-8 py-12 lg:grid-cols-[1.3fr_1fr] lg:gap-24 lg:py-16" aria-labelledby="home-stay-title"><div className="space-y-5"><h2 id="home-stay-title">Planning your Nairobi stay?</h2><p className="max-w-xl">Choose a room and share your dates with the team. Your booking is confirmed by staff.</p><ActionLink to="/make-a-booking">Request a stay</ActionLink></div><div className="border-t border-border pt-8 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-12"><HomePublications compact>{publications}</HomePublications></div></section>
+    <section className="site-container py-12 lg:py-16" aria-labelledby="home-stay-title"><div className="max-w-2xl space-y-5"><h2 id="home-stay-title">Planning your Nairobi stay?</h2><p className="max-w-xl">Choose a room and share your dates with the team. Your booking is confirmed by staff.</p><ActionLink to="/make-a-booking">Request a stay</ActionLink></div></section>
   </>
 }

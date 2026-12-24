@@ -37,7 +37,6 @@ export const primaryNavigation: readonly NavigationItem[] = [
     children: [
       { label: 'About us', to: '/about-us' },
       { label: 'Gallery', to: '/gallery' },
-      { label: 'Blog', to: '/blog' },
       { label: 'FAQs', to: '/faqs' },
     ],
   },
