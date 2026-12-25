@@ -4,15 +4,15 @@ Owner instructions received 30 October 2026. These supersede the conflicting his
 
 ## Room prices
 
-Use the room/rates-page amounts, rather than the booking form amounts:
+Display nightly rates in Kenyan shillings.
 
-| Tier | Approved USD amount | Kenyan-shilling amount |
-|---|---:|---|
-| Basic Double | $10 | KES 1,000 |
-| Standard Double | $15 | KES 1,300 |
-| Deluxe Double | $20 | KES 1,600 |
+| Tier | Nightly rate |
+|---|---:|
+| Basic Double | KES 1,000 |
+| Standard Double | KES 1,300 |
+| Deluxe Double | KES 1,600 |
 
-Rates are per night. The owner sets fixed prices in both currencies. Tax treatment and meal inclusions remain unconfirmed.
+Tax treatment and meal inclusions remain unconfirmed.
 
 ## Services and promotions
 

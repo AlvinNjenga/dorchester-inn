@@ -24,7 +24,7 @@ export default function RoomDetailsPage() {
         <div className="space-y-4"><img src={room.image.src} alt={room.image.alt} width={room.image.width} height={room.image.height} className="aspect-4/3 w-full rounded-lg object-cover" /><div className="hidden grid-cols-2 gap-4 sm:grid">{room.photos.filter(photo => photo.image.src !== room.image.src).slice(0, 2).map(photo => <a key={photo.id} href="#room-photos" aria-label={`Explore room photographs: ${photo.caption}`} className="block rounded-lg"><img src={photo.image.src} alt={photo.image.alt} width={photo.image.width} height={photo.image.height} loading="lazy" className="aspect-4/3 w-full rounded-lg object-cover" /></a>)}</div></div>
         <section className="min-w-0 space-y-6 rounded-lg bg-surface p-6 md:p-8" aria-labelledby="room-overview">
           <h2 id="room-overview">Your stay</h2>
-          <p className="font-semibold text-primary">USD ${room.price.usd} / KES {room.price.kes.toLocaleString('en-KE')} per night</p>
+          <p className="font-semibold text-primary">KES {room.price.kes.toLocaleString('en-KE')} per night</p>
           <ActionLink href={stayUrl(room)}>Request via WhatsApp</ActionLink><p>{room.description}</p><p>These are fixed listed amounts. Staff will confirm the total price, taxes, occupancy and meal arrangements for your dates.</p>
           {room.inclusions.length > 0 ? <><h3>Room features</h3><ul className="list-disc space-y-2 pl-5">{room.inclusions.map(item => <li key={item}>{item}</li>)}</ul></> : <p>Ask the team which kitchen supplies are provided for your stay.</p>}
 

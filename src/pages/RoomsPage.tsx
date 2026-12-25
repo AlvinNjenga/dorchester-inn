@@ -14,7 +14,7 @@ export default function RoomsPage() {
       </section>
       <section aria-labelledby="room-details" className="space-y-5 rounded-lg bg-surface p-6 md:p-8">
         <h2 id="room-details">Before you request a stay</h2>
-        <p>Rates are per night. USD and KES are fixed listed amounts, rather than currency conversions. Ask staff to confirm occupancy, meals, taxes and the inclusions for your chosen tier.</p>
+        <p>Rates are per night. Ask staff to confirm occupancy, meals, taxes and the inclusions for your chosen tier.</p>
         <ActionLink quiet to="/faqs">Questions about your stay</ActionLink>
       </section>
     </div>

@@ -55,7 +55,7 @@ export default function StyleSamplePage() {
       </section>
 
       <section aria-labelledby="sample-catalogue-grid" className="space-y-8">
-        <SectionHeading id="sample-catalogue-grid" title="Room cards" description="Room catalogue preview with owner-approved nightly prices in US dollars and Kenyan shillings." />
+        <SectionHeading id="sample-catalogue-grid" title="Room cards" description="Room catalogue preview with owner-approved nightly prices in Kenyan shillings." />
         <CatalogueGrid>
           {rooms.map((room) => (
             <RoomCard key={room.slug} room={room} />

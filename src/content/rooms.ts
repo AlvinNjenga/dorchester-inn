@@ -8,7 +8,7 @@ export type Room = {
   image: CatalogueImage
   photos: readonly GalleryItem[]
   inclusions: readonly string[]
-  price: { usd: number; kes: number; interval: 'night' }
+  price: { kes: number; interval: 'night' }
 }
 
 // Owner-approved fixed nightly rates. See
@@ -20,7 +20,7 @@ export const rooms = [
     photos: basicPhotos,
     inclusions: ['Double bed', 'Ensuite bathroom', 'Tea, coffee and water'],
     image: basicPhotos[0].image,
-    price: { usd: 10, kes: 1000, interval: 'night' },
+    price: { kes: 1000, interval: 'night' },
   },
   {
     slug: 'standard-double', title: 'Standard Double Room',
@@ -28,7 +28,7 @@ export const rooms = [
     photos: standardPhotos,
     inclusions: ['Double bed', 'Ensuite bathroom', 'Tea, coffee and water'],
     image: standardPhotos[0].image,
-    price: { usd: 15, kes: 1300, interval: 'night' },
+    price: { kes: 1300, interval: 'night' },
   },
   {
     slug: 'deluxe-double', title: 'Deluxe Double Room',
@@ -36,6 +36,6 @@ export const rooms = [
     photos: deluxePhotos,
     inclusions: [],
     image: deluxePhotos[0].image,
-    price: { usd: 20, kes: 1600, interval: 'night' },
+    price: { kes: 1600, interval: 'night' },
   },
 ] as const satisfies readonly Room[]

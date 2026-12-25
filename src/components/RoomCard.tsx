@@ -32,7 +32,7 @@ export default function RoomCard({ room, headingLevel: Heading = 'h3', showInclu
           : <p className="text-sm/normal">Ask staff for current room inclusions.</p>)}
         <div className={editorial ? 'mt-auto flex flex-wrap items-center justify-between gap-4 border-t border-border pt-4' : 'mt-auto space-y-4 pt-2'}>
           <p className="text-primary">
-            <span className="block font-semibold">USD ${room.price.usd.toLocaleString('en-US')} / KES {room.price.kes.toLocaleString('en-KE')}</span>
+            <span className="block font-semibold">KES {room.price.kes.toLocaleString('en-KE')}</span>
             <span className="text-sm/normal text-text-muted">per night</span>
           </p>
           {editorial ? <Link to={`/rooms/${room.slug}`} aria-label={`View ${room.title}`} className="inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4">View room</Link> : <ActionLink to={`/rooms/${room.slug}`} aria-label={`View ${room.title}`} className="px-3 sm:px-6">View room</ActionLink>}
